@@ -1,11 +1,25 @@
 Welcome to the KDM-ICP-10 wiki!      
 In this assignment I had learned to build a deep learning model and also finding accuracy.           
-1) I had succesfully runned the source code.        
+1) I had run the source code sucessfully.        
+ Firstly we should change the runtime type as GPU as it takes less time for training.         
 ![](https://github.com/SAICHANDUALURI/KDM-ICP-10/blob/main/DOCUMENTS.10/ICP10-01.JPG)         
+ Here I had imported some libraries like            
+    pandas which is used for reading the data,        
+    numpy which creates some arrays,       
+    seaborn for visualization of plots,      
+    stopwords to remove unnecessary words,      
+    matplotlib also used for generating plots,       
+    train_test split which splits the data into traing and testing,     
+    count vectorizer which changes texts into vectors.         
+ We should download the dataset and read the data.         
 ![](https://github.com/SAICHANDUALURI/KDM-ICP-10/blob/main/DOCUMENTS.10/ICP10-2.JPG)           
+  df.shape which shows the no.of rows and columns.Later we will drop some unecessary columns.       
 ![](https://github.com/SAICHANDUALURI/KDM-ICP-10/blob/main/DOCUMENTS.10/ICP10-3.JPG)           
+  Calculation of polarity rating as positive,neutral,negative.         
 ![](https://github.com/SAICHANDUALURI/KDM-ICP-10/blob/main/DOCUMENTS.10/ICP10-4.JPG)           
+  Plot the graph where the rating on x-axis and count on y-axis.           
 ![](https://github.com/SAICHANDUALURI/KDM-ICP-10/blob/main/DOCUMENTS.10/ICP10-5.JPG)           
+  Plot the polarity rating count with positive,neutral,negative bars on x-axis and count on y-axis.          
 ![](https://github.com/SAICHANDUALURI/KDM-ICP-10/blob/main/DOCUMENTS.10/ICP10-6.JPG)          
 ![](https://github.com/SAICHANDUALURI/KDM-ICP-10/blob/main/DOCUMENTS.10/ICP10-7.JPG)          
 ![](https://github.com/SAICHANDUALURI/KDM-ICP-10/blob/main/DOCUMENTS.10/ICP10-8.JPG)          
